@@ -44,3 +44,25 @@ bash.sh
 py_1.py
 py_2.py
 py_3.py
+Enter temperature in Celsius: 50.0°C = 122.00°F
+REPOSITORY   TAG       IMAGE ID       CREATED         SIZE
+bio_demo     latest    3440b3cca027   3 minutes ago   122MB
+    1  docker built -t temp-converter:1.0 .
+    2  docker built -t temp-converter 1.0 .
+    3  docker build -t bio_demo .
+    4  docker run --rm bio_demo
+    5  docker run --rm bio_demo 30
+    6  docker ps -a
+    7  docker ps -a |grep
+    8  docker images >> logs/log.txt
+    9  docker ps -a | grep "bio_demo"
+   10  docker ps -a | grep "bio_demo" >> logs/log.txt 
+   11  scripts/py_2.py
+   12  python scripts/py_2.py
+   13  docker build -t temp-convertor2.0 .
+   14  docker run -t \
+   15  docker run -it
+   16  docker run -it \ -v $(pwd)/logs:/app/logs \ temp_convertor2.0
+   17  docker build -t temp_convertor2.0 .
+   18  docker run -it -v $(pwd)/logs:/app/logs temp_convertor2.0
+   19  history 20 >> logs/log.txt 
