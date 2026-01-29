@@ -1,0 +1,46 @@
+path:/workspaces/BIO_PROJECT_DEMO
+path:Thu Jan 29 08:09:56 UTC 2026
+    1  -tar -czf archive.tar.gz data/
+    2  tar -czf archive.tar.gz data/
+    3  pwd
+    4  mkdir archives
+    5  mv achive.tar.gz archives/
+    6  mv archive.tar.gz archives/
+    7  history 20 >> logs/log.txt
+   20  cd ..
+   21  ./scripts/bash.sh archives/archives.tar.gz archives/archives_copy.tar.gz
+   22  scripts/bash.sh archives/archives.tar.gz archives/archives_copy.tar.gz
+   23  ls archives
+   24  ls archives
+   25  scripts/bash.sh archives/archives.tar.gz archives/archives_copy.tar.gz
+   26  ./scripts/bash.sh archives/archives.tar.gz archives/archives_copy.tar.gz
+   27  ./scripts/bash.sh archives/archives.tar.gz archives/archive_copy.tar.gz
+   28  ./scripts/bash.sh archives/archive.tar.gz archives/archive_copy.tar.gz
+   29  history 10 >> logs/log.txt
+.:
+README.md
+archives
+data
+data_files.zip
+logs
+scripts
+
+./archives:
+archive.tar.gz
+archive_copy.tar.gz
+
+./data:
+file_1.txt
+file_2.txt
+file_3.txt
+file_4.txt
+file_5.txt
+
+./logs:
+log.txt
+
+./scripts:
+bash.sh
+py_1.py
+py_2.py
+py_3.py
